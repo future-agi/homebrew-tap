@@ -1,9 +1,8 @@
-# Official Homebrew formula for Future AGI Omega CLI v1.0.0
 class Omega < Formula
-  desc "Terminal-first agent framework, Society runtime, and local Studio by Future AGI"
-  homepage "https://github.com/future-agi/omega"
+  desc "Terminal-first AI agent framework, harness, and Studio CLI"
+  homepage "https://futureagi.com"
   url "https://github.com/future-agi/omega/releases/download/v1.0.0/omega-cli-1.0.0.tar.gz"
-  sha256 "4f3599a53f5c8e3f0f8b50921421a145e450d1377dff7eacb8340b220330669f"
+  sha256 "47f57ffd712658a8f33951a80b565456a064178903a58adae149ad436e65a2dc"
   license "Apache-2.0"
 
   depends_on "node@22"
@@ -26,16 +25,7 @@ class Omega < Formula
     chmod 0755, bin/"omega"
   end
 
-  def caveats
-    <<~EOS
-      Get started with Omega:
-        omega setup      # connect a model provider (OpenAI, Anthropic, Gemini, or Gateway)
-        omega chat       # launch the interactive terminal chat experience
-        omega dev        # open local Omega Studio
-    EOS
-  end
-
   test do
-    assert_match(/\d+\.\d+\.\d+/, shell_output("#{bin}/omega --version"))
+    assert_match "1.0.0", shell_output("#{bin}/omega --version")
   end
 end
