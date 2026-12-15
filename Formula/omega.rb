@@ -1,8 +1,8 @@
 class Omega < Formula
   desc "Terminal-first AI agent framework, harness, and Studio CLI"
   homepage "https://futureagi.com"
-  url "https://github.com/future-agi/omega/releases/download/v1.0.1/omega-cli-1.0.1.tar.gz"
-  sha256 "7c37f149138981329949bf0ca97fcc287f01a9620d07defd7624009d7bb7e3e1"
+  url "https://github.com/future-agi/omega/releases/download/v1.4.0/omega-cli-1.4.0.tar.gz"
+  sha256 "596fa91f024bc0e76ec1d974127765044cc4978e1a4ad78c1a1ac4ac278d280e"
   license "Apache-2.0"
 
   depends_on "node@22"
@@ -26,6 +26,6 @@ class Omega < Formula
   end
 
   test do
-    assert_match "1.0.1", shell_output("#{bin}/omega --version")
+    assert_match "1.4.0", shell_output("#{bin}/omega --version")
   end
 end
