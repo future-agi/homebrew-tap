@@ -1,23 +1,23 @@
 class Trajectdb < Formula
   desc "Single-binary Rust database for AI agent trajectories, OLAP, search & vector"
   homepage "https://future-agi.github.io/trajectdb/"
-  version "1.12.0"
+  version "1.13.2"
   license "Apache-2.0"
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/future-agi/trajectdb/releases/download/v1.12.0/trajectdb-v1.12.0-darwin-arm64.tar.gz"
-    sha256 "492ffeede40cdafde3385adcb7831be2cdbd55a1d3d768426e5e1c7878a4586e"
+    url "https://github.com/future-agi/trajectdb/releases/download/v1.13.2/trajectdb-v1.13.2-darwin-arm64.tar.gz"
+    sha256 "d3ec12d6ebae2654bf2c557456105f085329b19516d33526dc4285bf93a57627"
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/future-agi/trajectdb/releases/download/v1.12.0/trajectdb-v1.12.0-linux-arm64.tar.gz"
-      sha256 "f4ae583b56bcfc0eb3b1786f9a3d13b9ff0ab816468575e6c782b7c367221e22"
+      url "https://github.com/future-agi/trajectdb/releases/download/v1.13.2/trajectdb-v1.13.2-linux-arm64.tar.gz"
+      sha256 "a147f7b670df5033caed0ec60b83a3a9a0cc0c190b0313a823e3a7219a429eae"
     end
     on_intel do
-      url "https://github.com/future-agi/trajectdb/releases/download/v1.12.0/trajectdb-v1.12.0-linux-amd64.tar.gz"
-      sha256 "e7ba1e628add53450616b94f78d1e763bd42b2c7a728671a87030e819aedda61"
+      url "https://github.com/future-agi/trajectdb/releases/download/v1.13.2/trajectdb-v1.13.2-linux-amd64.tar.gz"
+      sha256 "2b89c3034da6c63c3cde4884ce6e7c863f96dbba0d00267440dafdaaac005b02"
     end
   end
 
@@ -36,6 +36,6 @@ class Trajectdb < Formula
   end
 
   test do
-    assert_equal "trajectdb 1.12.0", shell_output("#{bin}/trajectdb --version").strip
+    assert_equal "trajectdb 1.13.2", shell_output("#{bin}/trajectdb --version").strip
   end
 end
