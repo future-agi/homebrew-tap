@@ -1,27 +1,44 @@
 # Future AGI Homebrew Tap
 
-Official Homebrew tap for [Omega](https://github.com/future-agi/omega) — the open-source framework for long-running, proactive, autonomous AI agents and agent teams (Apache-2.0).
+Official Homebrew tap for Future AGI open-source tools (Apache-2.0):
+
+- **[Omega](https://github.com/future-agi/omega)** — open-source framework for long-running, proactive, autonomous AI agents and agent teams.
+- **[TrajectDB](https://github.com/future-agi/trajectdb)** — single-binary Rust database for AI agent trajectories, OLAP, full-text & vector search, and PostgreSQL CDC.
 
 ## Install
 
 ```bash
+# TrajectDB (Apple Silicon macOS & Linux amd64/arm64)
+brew install future-agi/tap/trajectdb
+
+# Omega CLI
 brew install future-agi/tap/omega
 ```
 
-Or tap first and install:
+Or tap once and install:
 
 ```bash
 brew tap future-agi/tap
+brew install trajectdb
 brew install omega
 ```
 
 ## Upgrade
 
 ```bash
-brew update && brew upgrade omega
+brew update && brew upgrade trajectdb omega
 ```
 
 ## Get Started
+
+### TrajectDB
+
+```bash
+trajectdb --version
+trajectdb quickstart   # pre-seeded demo + Observatory UI on http://127.0.0.1:4318/ui
+```
+
+### Omega
 
 ```bash
 omega --version
