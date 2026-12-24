@@ -1,13 +1,13 @@
 class Omega < Formula
   desc "Terminal-first AI agent framework, harness, and Studio CLI"
   homepage "https://docs.futureagi.com/docs/omega/"
-  url "https://github.com/future-agi/omega/releases/download/v1.9.0/omega-cli-1.9.0.tar.gz"
-  sha256 "3ad07ccf76683250f51c81fd25a1751ee551a4694fa1132a6aaa7867debb9c2c"
+  url "https://github.com/future-agi/omega/releases/download/v1.9.3/omega-cli-1.9.3.tar.gz"
+  sha256 "21478f8a249efff19cb864b8cc66fafa30588f707a7789be6f6524169123330a"
   license "Apache-2.0"
 
   bottle do
-    root_url "https://github.com/future-agi/omega/releases/download/v1.9.0"
-    sha256 cellar: :any_skip_relocation, all: "4e0521b0d17f6f94f4f594be6d918814e27615bc41a8215c39db388978a270b7"
+    root_url "https://github.com/future-agi/omega/releases/download/v1.9.3"
+    sha256 cellar: :any_skip_relocation, all: "7d77da0ee9c4c55f66d88c47448d9556aec0f2fbdaedfc855327cfce0d7902d6"
   end
 
   depends_on "node"
@@ -31,6 +31,6 @@ class Omega < Formula
   end
 
   test do
-    assert_match "1.9.0", shell_output("#{bin}/omega --version")
+    assert_match "1.9.3", shell_output("#{bin}/omega --version")
   end
 end
